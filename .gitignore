@@ -1,0 +1,8 @@
+/candidate-key.hex
+/candidate-dossier.zip
+/candidate-dossier-decrypted.zip
+/candidate-dossier.enc
+/frontend/.env*
+!/frontend/.env.example
+/frontend/node_modules/
+/frontend/.next/

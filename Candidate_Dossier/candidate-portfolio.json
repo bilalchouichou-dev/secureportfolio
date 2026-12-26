@@ -1,0 +1,85 @@
+{
+  "fictional": true,
+  "id": "DEMO-IRSI-027",
+  "personal": {
+    "name": "Lina Aziri",
+    "city": "Casablanca",
+    "email": "lina.aziri@example.org"
+  },
+  "academic": {
+    "institution": "Atlas Institute of Digital Systems",
+    "programme": "Network and Information Security Engineering",
+    "semester": 9,
+    "expectedGraduation": 2027
+  },
+  "professional": {
+    "objective": "Final-year network engineering internship",
+    "experience": [
+      {
+        "organization": "Cedar Lab Systems",
+        "role": "Infrastructure intern",
+        "period": "July-August 2026"
+      }
+    ],
+    "skills": [
+      "Linux administration",
+      "Network segmentation",
+      "JavaScript",
+      "Solidity"
+    ]
+  },
+  "documents": [
+    {
+      "title": "Curriculum vitae",
+      "file": "01_Personal_Documents/CV.pdf"
+    },
+    {
+      "title": "Candidate identity sheet",
+      "file": "01_Personal_Documents/Identity_Document.pdf"
+    },
+    {
+      "title": "Baccalaureate summary",
+      "file": "02_Academic_Documents/Baccalaureate.pdf"
+    },
+    {
+      "title": "Enrollment summary",
+      "file": "02_Academic_Documents/Enrollment_Certificate.pdf"
+    },
+    {
+      "title": "Semester 5 transcript",
+      "file": "02_Academic_Documents/Transcript_S5.pdf"
+    },
+    {
+      "title": "Semester 6 transcript",
+      "file": "02_Academic_Documents/Transcript_S6.pdf"
+    },
+    {
+      "title": "Semester 7 transcript",
+      "file": "02_Academic_Documents/Transcript_S7.pdf"
+    },
+    {
+      "title": "Internship summary",
+      "file": "03_Internships/Internship_Certificate.pdf"
+    },
+    {
+      "title": "Cover letter",
+      "file": "04_Motivation/Cover_Letter.pdf"
+    },
+    {
+      "title": "Motivation letter",
+      "file": "04_Motivation/Motivation_Letter.pdf"
+    },
+    {
+      "title": "IoT project",
+      "file": "05_Projects/IoT_Project.pdf"
+    },
+    {
+      "title": "Cloud project",
+      "file": "05_Projects/Cloud_Project.pdf"
+    },
+    {
+      "title": "Blockchain project",
+      "file": "05_Projects/Blockchain_Project.pdf"
+    }
+  ]
+}
